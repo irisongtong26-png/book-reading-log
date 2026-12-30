@@ -1,0 +1,15 @@
+
+[
+    {
+        "id": 1,
+        "title": "Wonder",
+        "genre": "Fiction",
+        "rating": 5
+    },
+    {
+        "id": 2,
+        "title": "Cosmos",
+        "genre": "Science",
+        "rating": 4
+    }
+]
